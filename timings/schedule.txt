@@ -1,0 +1,5 @@
+Morning Batch: 9:00 AM to 11:00 AM
+Focus: Core Python and Git fundamentals.
+
+Evening Batch: 6:00 PM to 8:00 PM
+Focus: AWS EC2 deployment and hands-on coding practice.
